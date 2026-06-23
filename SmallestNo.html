@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Smallest Number</h2>
+<p id="result"></p>
+
+<script>
+let arr = [12, 45, 7, 89, 23];
+let smallest = arr[0];
+
+for(let i = 1; i < arr.length; i++){
+    if(arr[i] < smallest){
+        smallest = arr[i];
+    }
+}
+
+document.getElementById("result").innerHTML = smallest;
+</script>
+
+</body>
+</html>
